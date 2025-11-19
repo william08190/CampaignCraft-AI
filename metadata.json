@@ -1,0 +1,5 @@
+{
+  "name": "CampaignCraft AI",
+  "description": "A professional email marketing campaign generator that creates compelling subject lines, body copy, and custom visuals using Gemini Pro and Imagen.",
+  "requestFramePermissions": []
+}
